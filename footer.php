@@ -309,6 +309,13 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
           </a>
         </div>
+        <div class="foot-license-wrap">
+          <div class="foot-license-card">
+            <div class="foot-license-label">PPB License Number</div>
+            <div class="foot-license-num"><span><?php echo esc_html( $lph_ppb_license ); ?></span></div>
+            <div class="foot-license-sub">Pharmacy and Poisons Board of Kenya</div>
+          </div>
+        </div>
       </div>
 
       <!-- Quick Links -->
@@ -370,6 +377,22 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
             <span><?php echo esc_html( leshavin_hours() ); ?></span>
           </li>
         </ul>
+        <div class="foot-map-wrap">
+          <div class="foot-map">
+            <iframe
+              src="<?php echo esc_url( $lph_map_src ); ?>"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Leshavin Pharmacy Location - mini map"
+              tabindex="-1">
+            </iframe>
+            <a href="<?php echo esc_url( $lph_map_link ); ?>" class="foot-map-overlay" target="_blank" rel="noopener noreferrer" aria-label="Open full map"></a>
+          </div>
+          <a href="<?php echo esc_url( $lph_map_link ); ?>" class="foot-map-link" target="_blank" rel="noopener noreferrer">
+            View Map
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
 
     </div>
@@ -394,7 +417,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
 <!-- ==================== FLOATING WHATSAPP BUTTON (single) ==================== -->
 <a href="https://wa.me/<?php echo esc_attr( $lph_wa ); ?>?text=<?php echo urlencode( 'Hello Leshavin Pharmacy! I would like to place an order.' ); ?>"
    class="fab-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-  <span class="fab-tip">Chat on WhatsApp</span>
+  <span class="fab-tip">WhatsApp Us</span>
   <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
 </a>
 

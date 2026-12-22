@@ -1033,7 +1033,7 @@ $lp_pharmacy_schema = [
   'name'          => 'Leshavin Pharmacy',
   'description'   => $LP_SEO_DESC,
   'url'           => home_url( '/' ),
-  'telephone'     => '+' . $lp_phone,
+  'telephone'     => '+' . ltrim( $lp_phone, '+' ),
   'email'         => $lp_email,
   'areaServed'    => [
     [ '@type' => 'City',    'name' => 'Nairobi' ],
@@ -1480,7 +1480,7 @@ $lp_sale_ids = wc_get_product_ids_on_sale();
     <!-- Contact band -->
     <div class="lp-contact">
       <div class="lp-contact-item"><span class="lp-contact-label">Location</span><span class="lp-contact-val"><?php echo esc_html( $lp_place ); ?></span></div>
-      <div class="lp-contact-item"><span class="lp-contact-label">WhatsApp / Phone</span><span class="lp-contact-val">+<?php echo esc_html( $lp_phone ); ?></span></div>
+      <div class="lp-contact-item"><span class="lp-contact-label">WhatsApp / Phone</span><span class="lp-contact-val">+<?php echo esc_html( ltrim( $lp_phone, '+' ) ); ?></span></div>
       <?php if ( $LP_PPB_LICENSE ) : ?><div class="lp-contact-item"><span class="lp-contact-label">PPB License No</span><span class="lp-contact-val"><?php echo esc_html( $LP_PPB_LICENSE ); ?></span></div><?php endif; ?>
       <?php if ( $LP_HOURS_TEXT ) : ?><div class="lp-contact-item"><span class="lp-contact-label">Opening hours</span><span class="lp-contact-val"><?php echo esc_html( $LP_HOURS_TEXT ); ?></span></div><?php endif; ?>
       <div class="lp-contact-cta">

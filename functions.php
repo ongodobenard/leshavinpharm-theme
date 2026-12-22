@@ -1098,3 +1098,5 @@ add_action( 'wp_enqueue_scripts', function () {
 require_once get_template_directory() . '/lp-extras.php';
 
 require_once get_template_directory() . '/lp-ui.php';
+
+require_once get_template_directory() . '/lp-ui2.php';
