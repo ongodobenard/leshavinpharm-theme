@@ -469,7 +469,7 @@ if ( isset( $_GET['lp_added_name'] ) && function_exists('WC') && WC()->session )
 
       <!-- QUANTITY -->
       <div class="lp-pd-qty-row">
-        <span class="lp-pd-qty-label">Quantity</span>
+        <span class="lp-pd-qty-label">QTY</span>
         <div class="lp-pd-qty-stepper">
           <button type="button" class="lp-pd-qty-btn" id="lpPdQtyMinus" aria-label="Decrease quantity"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
           <input type="text" class="lp-pd-qty-input" id="lpPdQtyInput" value="1" inputmode="numeric">
