@@ -185,7 +185,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
     <i class="fa-solid fa-check" style="font-size:18px;line-height:1;color:#fff;" aria-hidden="true"></i>
   </div>
   <div class="lp-toast-body">
-    <div class="lp-toast-title">&#10003; Added to Cart</div>
+    <div class="lp-toast-title"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Added to Cart</div>
     <div class="lp-toast-name" id="lp-toast-name"></div>
     <div class="lp-toast-actions">
       <a href="<?php echo esc_url( function_exists('wc_get_cart_url') ? wc_get_cart_url() : '#' ); ?>" class="lp-toast-btn-cart">
@@ -442,8 +442,8 @@ $lp_current_orderby = isset( $_GET['orderby'] ) ? sanitize_text_field( wp_unslas
           'total'     => $lp_total,
           'mid_size'  => 1,
           'end_size'  => 1,
-          'prev_text' => '&#8249; Prev',
-          'next_text' => 'Next &#8250;',
+          'prev_text' => '<i class="fa-solid fa-angle-left" aria-hidden="true"></i> Prev',
+          'next_text' => 'Next <i class="fa-solid fa-angle-right" aria-hidden="true"></i>',
           'type'      => 'array',
         ]);
         if ( $lp_links ) :

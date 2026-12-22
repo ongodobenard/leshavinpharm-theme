@@ -558,7 +558,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
     wrap.className = 'cp-qty-wrap';
 
     var minus = document.createElement('button');
-    minus.type = 'button'; minus.className = 'cp-qty-btn'; minus.innerHTML = '&#8722;';
+    minus.type = 'button'; minus.className = 'cp-qty-btn'; minus.innerHTML = '<i class="fa-solid fa-minus" aria-hidden="true"></i>';
     minus.setAttribute('aria-label','Decrease quantity');
 
     var plus = document.createElement('button');

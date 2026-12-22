@@ -690,7 +690,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
     <i class="fa-solid fa-check" style="font-size:18px;line-height:1;color:#fff;" aria-hidden="true"></i>
   </div>
   <div class="lp-toast-body">
-    <div class="lp-toast-title">&#10003; Added to Cart</div>
+    <div class="lp-toast-title"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Added to Cart</div>
     <div class="lp-toast-name" id="lp-toast-name"></div>
     <div class="lp-toast-actions">
       <a href="<?php echo esc_url( function_exists('wc_get_cart_url') ? wc_get_cart_url() : '#' ); ?>" class="lp-toast-btn-cart">
@@ -1065,7 +1065,7 @@ if ( ! $lp_has_yoast_local ) : ?>
 <!-- HERO -->
 <?php
 $lp_hero_slides = [
-  [ 'img' => 'homebg.png',  'label' => 'Welcome To Leshavin Pharmacy', 'h1a' => 'Affordable Online Pharmacy Kenya:', 'h1b' => 'Your Health, Our Priority.', 'sub' => 'Genuine medicines and healthcare products from a trusted Nairobi pharmacy, delivered fast across Kenya.', 'pos' => 'center 25%' ],
+  [ 'img' => 'herobg.webp',  'label' => 'Welcome To Leshavin Pharmacy', 'h1a' => 'Online Pharmacy Kenya:', 'h1b' => 'Trusted Care.', 'sub' => 'Genuine medicines and healthcare products from a trusted Nairobi pharmacy, delivered fast across Kenya.', 'pos' => 'center 25%' ],
   [ 'img' => 'cerave.png',  'label' => 'Skincare',            'h1a' => 'Certified CeraVe',   'h1b' => 'Skincare Range.', 'sub' => 'Dermatologist recommended skin care products in Kenya, now in stock and ready to ship.', 'pos' => 'center top' ],
   [ 'img' => 'wegovy.png',  'label' => 'In Stock',            'h1a' => 'Wegovy Now',         'h1b' => 'Available.',      'sub' => 'Speak to our pharmacist in Nairobi about weight management support today.', 'pos' => 'center' ],
 ];
@@ -1089,8 +1089,8 @@ $lp_hero_slides = [
     </div>
   </div>
   <?php endforeach; ?>
-  <button class="lp-hero2-nav lp-hero2-prev" id="lpHero2Prev" aria-label="Previous">&#8249;</button>
-  <button class="lp-hero2-nav lp-hero2-next" id="lpHero2Next" aria-label="Next">&#8250;</button>
+  <button class="lp-hero2-nav lp-hero2-prev" id="lpHero2Prev" aria-label="Previous"><i class="fa-solid fa-angle-left" aria-hidden="true"></i></button>
+  <button class="lp-hero2-nav lp-hero2-next" id="lpHero2Next" aria-label="Next"><i class="fa-solid fa-angle-right" aria-hidden="true"></i></button>
   <div class="lp-hero2-dots">
     <?php foreach ( $lp_hero_slides as $i => $s ) : ?>
       <button class="lp-hero2-dot <?php echo $i === 0 ? 'active' : ''; ?>" data-s="<?php echo $i; ?>"></button>
@@ -1153,7 +1153,7 @@ $lp_fallback   = '<i class="fa-solid fa-capsules" aria-hidden="true"></i>';
         <div class="lp-sec-tag">Browse</div>
         <h2 class="lp-sec-title">Popular <span>Categories</span></h2>
       </div>
-      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all categories &rarr;</a>
+      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="lp-popcat-track" id="lpPopTrack">
       <?php if ( $lp_categories && ! is_wp_error( $lp_categories ) ) :
@@ -1221,7 +1221,7 @@ $lp_fallback   = '<i class="fa-solid fa-capsules" aria-hidden="true"></i>';
         <div class="lp-sec-tag">Trending</div>
         <h2 class="lp-sec-title">Popular <span>Products</span></h2>
       </div>
-      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all products &rarr;</a>
+      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all products <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="lp-prod-grid">
       <?php
@@ -1246,8 +1246,8 @@ $lp_sale_ids = wc_get_product_ids_on_sale();
         <div class="lp-disc-hdr">
           <h2 class="lp-disc-title">Discounted Products</h2>
           <div class="lp-disc-arrows">
-            <button class="lp-disc-arrow" id="lpDiscPrev" aria-label="Previous">&#8249;</button>
-            <button class="lp-disc-arrow" id="lpDiscNext" aria-label="Next">&#8250;</button>
+            <button class="lp-disc-arrow" id="lpDiscPrev" aria-label="Previous"><i class="fa-solid fa-angle-left" aria-hidden="true"></i></button>
+            <button class="lp-disc-arrow" id="lpDiscNext" aria-label="Next"><i class="fa-solid fa-angle-right" aria-hidden="true"></i></button>
           </div>
         </div>
         <div class="lp-disc-track" id="lpDiscTrack">
@@ -1348,7 +1348,7 @@ $lp_sale_ids = wc_get_product_ids_on_sale();
         <div class="lp-sec-tag">Top Rated</div>
         <h2 class="lp-sec-title">Best Selling <span>Items</span></h2>
       </div>
-      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all best sellers &rarr;</a>
+      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all best sellers <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="lp-prod-grid">
       <?php
@@ -1367,7 +1367,7 @@ $lp_sale_ids = wc_get_product_ids_on_sale();
         <div class="lp-sec-tag">Right Now</div>
         <h2 class="lp-sec-title">Trending <span>Products</span></h2>
       </div>
-      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all &rarr;</a>
+      <a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" class="lp-viewall">View all <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
     <div class="lp-trend-wrap">
       <div class="lp-trend-left">

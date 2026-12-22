@@ -570,7 +570,7 @@ $lph_has_brands  = $lph_brands && ! is_wp_error( $lph_brands ) && count( $lph_br
     <a href="<?php echo esc_url( home_url('/') ); ?>" class="lph-mnav-brand" aria-label="Leshavin Pharmacy, go to homepage">
       <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/js/images/logo2.png' ); ?>" alt="Leshavin Pharmacy">
     </a>
-    <button class="lph-mnav-close" id="lphMnavClose" aria-label="Close menu">&#x2715;</button>
+    <button class="lph-mnav-close" id="lphMnavClose" aria-label="Close menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
   </div>
 
   <a href="<?php echo esc_url( home_url('/') ); ?>" class="lph-mnav-link<?php echo is_front_page() ? ' active' : ''; ?>">Home</a>
@@ -777,9 +777,9 @@ $lph_has_brands  = $lph_brands && ! is_wp_error( $lph_brands ) && count( $lph_br
   var placeholder = document.getElementById('lphStickyPlaceholder');
 
   function onScroll(){
-    var scrolled = window.scrollY > 30;
+    var scrolled = window.scrollY > (topbar ? topbar.offsetHeight : 0);
 
-    if (topbar) topbar.classList.toggle('lph-topbar-hidden', scrolled);
+    /* top bar scrolls away naturally */
 
     if (stickyWrap && placeholder) {
       if (scrolled) {
@@ -820,17 +820,17 @@ $lph_has_brands  = $lph_brands && ! is_wp_error( $lph_brands ) && count( $lph_br
 <div class="site-breadcrumb" style="padding:12px 40px;font-size:13px;color:var(--lph-text-light);display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
   <a href="<?php echo esc_url( home_url('/') ); ?>" style="color:var(--lph-blue-dark);text-decoration:none;">Home</a>
   <?php if ( is_shop() ) : ?>
-    <span>&#8250;</span><span>Shop</span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span><span>Shop</span>
   <?php elseif ( is_singular('product') ) : ?>
-    <span>&#8250;</span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span>
     <?php if ( function_exists('wc_get_page_id') ) : ?><a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" style="color:var(--lph-blue-dark);text-decoration:none;">Shop</a><?php endif; ?>
-    <span>&#8250;</span><span><?php the_title(); ?></span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span><span><?php the_title(); ?></span>
   <?php elseif ( is_product_category() ) : ?>
-    <span>&#8250;</span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span>
     <?php if ( function_exists('wc_get_page_id') ) : ?><a href="<?php echo esc_url( get_permalink( wc_get_page_id('shop') ) ); ?>" style="color:var(--lph-blue-dark);text-decoration:none;">Shop</a><?php endif; ?>
-    <span>&#8250;</span><span><?php single_cat_title(); ?></span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span><span><?php single_cat_title(); ?></span>
   <?php elseif ( is_page() ) : ?>
-    <span>&#8250;</span><span><?php the_title(); ?></span>
+    <span><i class="fa-solid fa-angle-right" aria-hidden="true"></i></span><span><?php the_title(); ?></span>
   <?php endif; ?>
 </div>
 <?php endif; ?>

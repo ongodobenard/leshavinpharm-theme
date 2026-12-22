@@ -1094,3 +1094,5 @@ add_filter( 'woocommerce_add_to_cart_fragments', function ( $fragments ) {
 add_action( 'wp_enqueue_scripts', function () {
   if ( function_exists('is_woocommerce') ) wp_enqueue_script( 'wc-cart-fragments' );
 }, 20 );
+
+require_once get_template_directory() . '/lp-extras.php';

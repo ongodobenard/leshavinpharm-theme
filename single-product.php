@@ -312,7 +312,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
     <i class="fa-solid fa-check" style="font-size:18px;line-height:1;color:#fff;" aria-hidden="true"></i>
   </div>
   <div class="lp-toast-body">
-    <div class="lp-toast-title">&#10003; Added to Cart</div>
+    <div class="lp-toast-title"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Added to Cart</div>
     <div class="lp-toast-name" id="lp-pd-toast-name"></div>
     <div class="lp-toast-actions">
       <a href="<?php echo esc_url( function_exists('wc_get_cart_url') ? wc_get_cart_url() : '#' ); ?>" class="lp-toast-btn-cart">
@@ -413,7 +413,7 @@ if ( isset( $_GET['lp_added_name'] ) && function_exists('WC') && WC()->session )
       <div class="lp-pd-rating">
         <span class="lp-pd-stars"><?php
           $full = round($avg_rating);
-          for ($i=1;$i<=5;$i++) echo $i <= $full ? '&#9733;' : '&#9734;';
+          for ($i=1;$i<=5;$i++) echo $i <= $full ? '<i class="fa-solid fa-star" aria-hidden="true"></i>' : '<i class="fa-regular fa-star" aria-hidden="true"></i>';
         ?></span>
         <span class="lp-pd-rating-count">(<?php echo intval($review_count); ?> customer review<?php echo $review_count == 1 ? '' : 's'; ?>)</span>
       </div>
@@ -471,7 +471,7 @@ if ( isset( $_GET['lp_added_name'] ) && function_exists('WC') && WC()->session )
       <div class="lp-pd-qty-row">
         <span class="lp-pd-qty-label">Quantity</span>
         <div class="lp-pd-qty-stepper">
-          <button type="button" class="lp-pd-qty-btn" id="lpPdQtyMinus" aria-label="Decrease quantity">&#8722;</button>
+          <button type="button" class="lp-pd-qty-btn" id="lpPdQtyMinus" aria-label="Decrease quantity"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
           <input type="text" class="lp-pd-qty-input" id="lpPdQtyInput" value="1" inputmode="numeric">
           <button type="button" class="lp-pd-qty-btn" id="lpPdQtyPlus" aria-label="Increase quantity">+</button>
         </div>
