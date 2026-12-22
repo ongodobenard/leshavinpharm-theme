@@ -396,7 +396,6 @@ $lp_current_orderby = isset( $_GET['orderby'] ) ? sanitize_text_field( wp_unslas
             <div class="lp-shop-body">
               <?php if ( $cat_name ) : ?><div class="lp-shop-cat"><?php echo $cat_name; ?></div><?php endif; ?>
               <div class="lp-shop-name"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></div>
-              <div class="lp-shop-desc"><?php echo esc_html( wp_trim_words( get_the_excerpt(), 14 ) ); ?></div>
               <div class="lp-shop-footer">
                 <div class="lp-shop-price-row">
                   <?php if ( $on_sale && $reg ) : ?><div class="lp-shop-price-old">KSh <?php echo number_format( (float) $reg, 2 ); ?></div><?php endif; ?>
@@ -570,17 +569,7 @@ $lp_current_orderby = isset( $_GET['orderby'] ) ? sanitize_text_field( wp_unslas
     window.history.replaceState(null, '', cleanUrl.toString());
   }
 
-  function lpRefreshCart() {
-    fetch(window.location.href.split('#')[0], { credentials: 'same-origin', cache: 'no-store' })
-      .then(function (r) { return r.text(); })
-      .then(function (html) {
-        var doc = new DOMParser().parseFromString(html, 'text/html');
-        var fresh = doc.querySelectorAll('.lph-cart-wrap');
-        document.querySelectorAll('.lph-cart-wrap').forEach(function (el, i) {
-          if (fresh[i]) el.replaceWith(fresh[i]);
-        });
-      }).catch(function () {});
-  }
+  function lpRefreshCart() { if (window.lpCartSync) window.lpCartSync(); }
   function lpAdd(pid, qty) {
     var fb = new URL(window.location.href);
     fb.searchParams.set('add-to-cart', pid);

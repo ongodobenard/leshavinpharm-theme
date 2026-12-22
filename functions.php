@@ -1108,3 +1108,5 @@ require_once get_template_directory() . '/lp-ui4.php';
 require_once get_template_directory() . '/lp-ui5.php';
 
 require_once get_template_directory() . '/lp-ui6.php';
+
+require_once get_template_directory() . '/lp-ui7.php';

@@ -709,17 +709,7 @@ if ( isset( $_GET['lp_added_name'] ) && function_exists('WC') && WC()->session )
     window.history.replaceState(null, '', cleanUrl.toString());
   }
 
-  function lpRefreshCart() {
-    fetch(window.location.href.split('#')[0], { credentials: 'same-origin', cache: 'no-store' })
-      .then(function (r) { return r.text(); })
-      .then(function (html) {
-        var doc = new DOMParser().parseFromString(html, 'text/html');
-        var fresh = doc.querySelectorAll('.lph-cart-wrap');
-        document.querySelectorAll('.lph-cart-wrap').forEach(function (el, i) {
-          if (fresh[i]) el.replaceWith(fresh[i]);
-        });
-      }).catch(function () {});
-  }
+  function lpRefreshCart() { if (window.lpCartSync) window.lpCartSync(); }
   function lpAdd(pid, qty) {
     var fb = new URL(window.location.href);
     fb.searchParams.set('add-to-cart', pid);
