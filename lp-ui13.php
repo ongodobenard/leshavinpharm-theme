@@ -18,7 +18,7 @@ function lp_live_search() {
         'has_password'   => false,
         's'              => $q,
         'search_columns' => array( 'post_title' ),
-        'posts_per_page' => 8,
+        'posts_per_page' => 30,
         'no_found_rows'  => true,
         'tax_query'      => array( array(
             'taxonomy' => 'product_visibility',
@@ -49,7 +49,7 @@ add_action( 'wp_ajax_nopriv_lp_live_search', 'lp_live_search' );
 add_action( 'wp_footer', function () {
     ?>
 <style id="lp-ui13">
-.lp-live{position:fixed;z-index:1000000;background:#fff;border:1.5px solid #e4e9ef;border-radius:8px;box-shadow:0 14px 36px rgba(18,90,148,.2);overflow-y:auto;box-sizing:border-box}
+.lp-live{position:fixed;z-index:1000000;background:#fff;border:1.5px solid #e4e9ef;border-radius:8px;box-shadow:0 14px 36px rgba(18,90,148,.2);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#8dc63f #eaf0f5;box-sizing:border-box}
 .lp-live[hidden]{display:none}
 .lp-live a{display:flex;align-items:center;gap:10px;padding:8px 12px;text-decoration:none;color:#1c2b3a;border-bottom:1px solid #eef2f6;font:600 .82rem/1.3 Inter,sans-serif}
 .lp-live a:hover,.lp-live a.on{background:#eaf3fb}
@@ -76,7 +76,7 @@ add_action( 'wp_footer', function () {
       box.style.left = r.left + 'px';
       box.style.width = r.width + 'px';
       box.style.top = (r.bottom + 4) + 'px';
-      box.style.maxHeight = Math.max(160, window.innerHeight - r.bottom - 16) + 'px';
+      box.style.maxHeight = Math.max(160, Math.min(420, (window.visualViewport ? window.visualViewport.height : window.innerHeight) - r.bottom - 16)) + 'px';
     }
     function hide() { box.hidden = true; at = -1; }
     function add(tag, cls, text, parent) {
