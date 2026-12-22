@@ -250,7 +250,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
       </div>
       <div class="lc-hero-media">
         <div class="lc-hero-badge">
-          <svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
         </div>
       </div>
     </div>
@@ -264,7 +264,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
       <!-- INFO CARDS -->
       <div class="lc-info-grid">
         <div class="lc-info-card">
-          <div class="lc-info-icon"><svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg></div>
+          <div class="lc-info-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
           <div>
             <div class="lc-info-label">Phone / WhatsApp</div>
             <div class="lc-info-value"><a href="tel:+<?php echo esc_attr( $lc_wa ); ?>"><?php echo esc_html( $lc_phone ); ?></a></div>
@@ -273,7 +273,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
         </div>
 
         <div class="lc-info-card">
-          <div class="lc-info-icon"><svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg></div>
+          <div class="lc-info-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
           <div>
             <div class="lc-info-label">Email Us</div>
             <div class="lc-info-value"><a href="mailto:<?php echo esc_attr( $lc_email ); ?>"><?php echo esc_html( $lc_email ); ?></a></div>
@@ -282,7 +282,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
         </div>
 
         <div class="lc-info-card">
-          <div class="lc-info-icon"><svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></div>
+          <div class="lc-info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
           <div>
             <div class="lc-info-label">Our Location</div>
             <div class="lc-info-value"><?php echo esc_html( $lc_addr ); ?></div>
@@ -291,7 +291,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
         </div>
 
         <div class="lc-info-card">
-          <div class="lc-info-icon"><svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg></div>
+          <div class="lc-info-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
           <div>
             <div class="lc-info-label">Business Hours</div>
             <div class="lc-info-value">Mon - Sat: 8:00 AM - 8:00 PM</div>
@@ -342,17 +342,17 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
           </div>
 
           <button type="button" class="lc-submit-btn" id="lcSubmitBtn">
-            <svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" /></svg>
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
             Send Message
           </button>
 
           <div class="lc-toast lc-toast-success" id="lcSuccess" role="alert" aria-live="polite">
-            <svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="font-size:16px;line-height:1;" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+            <i class="fa-solid fa-check" style="font-size:16px;line-height:1;" aria-hidden="true"></i>
             <span>Thanks for reaching out to Leshavin Pharmacy! Our team will get back to you shortly. For urgent matters, WhatsApp us on <a href="https://wa.me/<?php echo esc_attr( $lc_wa ); ?>" style="color:inherit;text-decoration:underline;font-weight:800;" target="_blank" rel="noopener"><?php echo esc_html( $lc_phone ); ?></a>.</span>
           </div>
 
           <div class="lc-toast lc-toast-error" id="lcError" role="alert" aria-live="polite">
-            <svg class="lp-ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="font-size:16px;line-height:1;" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="12" x2="12" y1="8" y2="12" /><line x1="12" x2="12.01" y1="16" y2="16" /></svg>
+            <i class="fa-solid fa-circle-exclamation" style="font-size:16px;line-height:1;" aria-hidden="true"></i>
             <span id="lcErrorText"></span>
           </div>
         </form>
