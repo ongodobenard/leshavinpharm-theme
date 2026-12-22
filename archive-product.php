@@ -32,7 +32,7 @@ body{font-family:var(--lp-font-body);overflow-x:hidden;}
   position:relative;
   margin:24px 40px 0;
   height:280px;
-  border-radius:20px;
+  border-radius:10px;
   overflow:hidden;
   background:var(--lp-blue-dark);
   display:flex;
@@ -81,8 +81,8 @@ body{font-family:var(--lp-font-body);overflow-x:hidden;}
 .lp-shop-card:hover{box-shadow:0 12px 30px rgba(18,90,148,.1);transform:translateY(-2px);}
 .list-view .lp-shop-card{flex-direction:row;}
 .list-view .lp-shop-img{width:220px;flex-shrink:0;height:auto;}
-.lp-shop-badge-sale{position:absolute;top:10px;left:10px;background:var(--lp-green-dark);color:#fff;font-family:var(--lp-font-head);font-size:.6rem;font-weight:600;letter-spacing:.03em;padding:3px 9px;border-radius:50px;z-index:2;}
-.lp-shop-badge-new{position:absolute;top:10px;left:10px;background:var(--lp-blue);color:#fff;font-family:var(--lp-font-head);font-size:.6rem;font-weight:600;letter-spacing:.03em;padding:3px 9px;border-radius:50px;z-index:2;}
+.lp-shop-badge-sale{position:absolute;top:10px;left:10px;background:var(--lp-green-dark);color:#fff;font-family:var(--lp-font-head);font-size:.6rem;font-weight:600;letter-spacing:.03em;padding:3px 9px;border-radius:10px;z-index:2;}
+.lp-shop-badge-new{position:absolute;top:10px;left:10px;background:var(--lp-blue);color:#fff;font-family:var(--lp-font-head);font-size:.6rem;font-weight:600;letter-spacing:.03em;padding:3px 9px;border-radius:10px;z-index:2;}
 .lp-shop-wish{position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:50%;background:#fff;border:none;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.1);cursor:pointer;z-index:2;}
 .lp-shop-wish svg{width:14px;height:14px;color:var(--lp-blue-dark);}
 .lp-shop-wish i{font-size:12px;line-height:1}

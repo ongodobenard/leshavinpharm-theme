@@ -365,7 +365,7 @@ if ( ! function_exists( 'leshavin_build_admin_contact_email_html' ) ) {
     </div>
 
     <div style="padding:28px;">
-      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:20px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
+      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:10px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
         Website Contact Form<?php echo $dept ? ' &nbsp;|&nbsp; ' . esc_html( $dept ) : ''; ?>
       </div>
 
@@ -459,7 +459,7 @@ if ( ! function_exists( 'leshavin_build_admin_prescription_email_html' ) ) {
     </div>
 
     <div style="padding:28px;">
-      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:20px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
+      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:10px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
         Prescription Submission
       </div>
 
@@ -627,7 +627,7 @@ if ( ! function_exists( 'leshavin_build_order_email_html' ) ) {
         Thank you, <strong><?php echo esc_html( $first_name ); ?></strong>. We have received your order and will contact you shortly to confirm delivery.
       </p>
 
-      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:20px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:13px;margin-bottom:20px;">
+      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:10px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:13px;margin-bottom:20px;">
         Order #<?php echo esc_html( $order->get_id() ); ?>
       </div>
 
@@ -730,7 +730,7 @@ if ( ! function_exists( 'leshavin_build_admin_order_email_html' ) ) {
     </div>
 
     <div style="padding:28px;">
-      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:20px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
+      <div style="display:inline-block;background:#f8f9fc;border:1px solid #e7ebf1;border-radius:10px;padding:6px 16px;color:#0e2358;font-weight:700;font-size:12px;margin-bottom:16px;">
         <?php echo esc_html( $via_label ); ?> &nbsp;|&nbsp; Order #<?php echo esc_html( $order->get_id() ); ?>
       </div>
 
@@ -1096,3 +1096,5 @@ add_action( 'wp_enqueue_scripts', function () {
 }, 20 );
 
 require_once get_template_directory() . '/lp-extras.php';
+
+require_once get_template_directory() . '/lp-ui.php';

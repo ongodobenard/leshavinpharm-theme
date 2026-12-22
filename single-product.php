@@ -80,7 +80,7 @@ body{font-family:var(--lp-font-body);overflow-x:hidden;}
 .lp-pd-thumb img{max-width:100%;max-height:100%;object-fit:contain;}
 
 /* INFO COLUMN */
-.lp-pd-badge{display:inline-block;background:var(--lp-green-dark);color:#fff;font-family:var(--lp-font-head);font-size:.66rem;font-weight:600;letter-spacing:.03em;padding:4px 12px;border-radius:50px;margin-bottom:12px;}
+.lp-pd-badge{display:inline-block;background:var(--lp-green-dark);color:#fff;font-family:var(--lp-font-head);font-size:.66rem;font-weight:600;letter-spacing:.03em;padding:4px 12px;border-radius:10px;margin-bottom:12px;}
 .lp-pd-cat{font-family:var(--lp-font-head);font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--lp-blue);text-decoration:none;display:inline-block;margin-bottom:8px;}
 .lp-pd-cat:hover{color:var(--lp-blue-dark);}
 .lp-pd-title{font-family:var(--lp-font-head);font-size:1.6rem;font-weight:700;color:var(--lp-text);line-height:1.25;margin:0 0 10px;}

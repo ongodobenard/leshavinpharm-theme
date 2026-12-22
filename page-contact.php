@@ -64,7 +64,7 @@ $lc_map_src  = 'https://www.google.com/maps?q=' . rawurlencode( $lc_addr ) . '&o
 
 .lc-hero-media{
   position:relative;
-  border-radius:20px;
+  border-radius:10px;
   overflow:hidden;
   min-height:300px;
   background-image:url('<?php echo esc_url( $lc_hero_bg ); ?>');

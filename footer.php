@@ -297,7 +297,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
           <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/js/images/logo2.png' ); ?>" alt="Leshavin Pharmacy">
           <span class="foot-logo-tag">Reliable Care At Your Doorstep</span>
         </a>
-        <p class="foot-desc">Leshavin Pharmacy brings genuine, quality-assured medicines and everyday health essentials straight to your door: fast, dependable and trusted by families across Nairobi and beyond.</p>
+        <p class="foot-desc">Leshavin Pharmacy brings genuine, quality-assured medicines and everyday health essentials straight to your door: fast, dependable and trusted by families across Nairobi and beyond, <strong style="color:#fff">PPB License Number: <?php echo esc_html( $lph_ppb_license ); ?></strong>.</p>
         <div class="foot-socs">
           <a href="<?php echo esc_url( get_option('leshavin_facebook','#') ); ?>" class="foot-soc" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
             <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
@@ -308,20 +308,6 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
           <a href="https://wa.me/<?php echo esc_attr( $lph_wa ); ?>" class="foot-soc" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
           </a>
-        </div>
-
-        <!-- PPB LICENSE BADGE — same content/format as the About Us
-             "Licensed & Compliant" card. Its exact top margin is set
-             by the JS block near the end of this file so its bottom
-             border lines up precisely with the mini map's bottom
-             border on desktop, regardless of how tall either column
-             ends up being. -->
-        <div class="foot-license-wrap">
-          <div class="foot-license-card">
-            <div class="foot-license-label">PPB License Number</div>
-            <div class="foot-license-num"><span><?php echo esc_html( $lph_ppb_license ); ?></span></div>
-            <div class="foot-license-sub">Pharmacy and Poisons Board of Kenya</div>
-          </div>
         </div>
       </div>
 
@@ -384,24 +370,6 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
             <span><?php echo esc_html( leshavin_hours() ); ?></span>
           </li>
         </ul>
-
-        <!-- MINI MAP (matches reference screenshot: thumbnail map + "View Map" link) -->
-        <div class="foot-map-wrap">
-          <div class="foot-map">
-            <iframe
-              src="<?php echo esc_url( $lph_map_src ); ?>"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Leshavin Pharmacy Location — mini map"
-              tabindex="-1">
-            </iframe>
-            <a href="<?php echo esc_url( $lph_map_link ); ?>" class="foot-map-overlay" target="_blank" rel="noopener noreferrer" aria-label="Open full map"></a>
-          </div>
-          <a href="<?php echo esc_url( $lph_map_link ); ?>" class="foot-map-link" target="_blank" rel="noopener noreferrer">
-            View Map
-            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-          </a>
-        </div>
       </div>
 
     </div>
@@ -429,54 +397,6 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
   <span class="fab-tip">Chat on WhatsApp</span>
   <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
 </a>
-
-<!-- ==================== FOOTER LICENSE / MAP ALIGNMENT ====================
-     Measures the actual rendered bottom edge of the mini map and the
-     license card, then sets the exact top margin on the license card's
-     wrapper so their bottom borders match pixel-for-pixel - independent
-     of how tall either footer column happens to be. Re-runs after load,
-     shortly after (in case the Google Maps iframe or a webfont shifts
-     the layout post-paint), on resize, and once fonts finish loading. -->
-<script>
-(function(){
-  function alignFooterLicense(){
-    var wrap = document.querySelector('.foot-license-wrap');
-    var map  = document.querySelector('.foot-map');
-    var card = document.querySelector('.foot-license-card');
-    if (!wrap || !map || !card) return;
-
-    // Only meaningful once the four footer columns actually sit side
-    // by side - matches the grid's own stacking breakpoint. Below
-    // that, clear any inline offset so the normal stacked CSS margin
-    // (set in the max-width:960px block) applies instead.
-    if (window.innerWidth <= 960) {
-      wrap.style.marginTop = '';
-      return;
-    }
-
-    wrap.style.marginTop = '0px'; // reset first so old offsets don't stack up on re-measure
-    var mapBottom  = map.getBoundingClientRect().bottom;
-    var cardBottom = card.getBoundingClientRect().bottom;
-    var delta = mapBottom - cardBottom;
-    wrap.style.marginTop = (delta > 0 ? delta : 0) + 'px';
-  }
-
-  function run(){
-    alignFooterLicense();
-    setTimeout(alignFooterLicense, 400);
-    setTimeout(alignFooterLicense, 1200);
-  }
-
-  if (document.readyState === 'complete') run();
-  else window.addEventListener('load', run);
-
-  window.addEventListener('resize', alignFooterLicense);
-
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(alignFooterLicense);
-  }
-})();
-</script>
 
 <?php wp_footer(); ?>
 </body>

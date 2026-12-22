@@ -319,7 +319,7 @@ body{font-family:var(--lph-font-body);}
 
 .lph-nav-contact > a{
   background:var(--lph-green-dark) !important;color:#fff !important;
-  border-radius:50px !important;border-bottom:none !important;
+  border-radius:10px !important;border-bottom:none !important;
   margin:8px 0 8px 8px !important;padding:8px 22px !important;
   font-weight:700 !important;transition:background .2s,transform .15s !important;
 }
@@ -410,7 +410,7 @@ body{font-family:var(--lph-font-body);}
 
 .lph-mnav-contact{
   margin:16px 22px;display:flex;align-items:center;justify-content:center;gap:7px;
-  background:var(--lph-green-dark);color:#fff !important;border-radius:50px;
+  background:var(--lph-green-dark);color:#fff !important;border-radius:10px;
   padding:11px 22px !important;font-size:.85rem;font-weight:700;
   border-bottom:none !important;transition:background .2s !important;
 }

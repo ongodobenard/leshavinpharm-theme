@@ -272,7 +272,7 @@ i.fa-solid,i.fa-regular,i.fa-brands{display:inline-flex;align-items:center;justi
           <div><div class="tc-trust-title">Reliable</div><div class="tc-trust-sub">We are committed to quality service.</div></div>
         </div>
         <div class="tc-trust-item">
-          <div class="tc-trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a4 4 0 00-8 0v3H8l-4 4 4 4h2v-2"/><path d="M6 16a4 4 0 008 0v-3h2l4-4-4-4h-2v2"/></svg></div>
+          <div class="tc-trust-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
           <div><div class="tc-trust-title">Fair Use</div><div class="tc-trust-sub">Use our website responsibly.</div></div>
         </div>
       </div>
