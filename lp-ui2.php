@@ -26,6 +26,9 @@ html body .fab-whatsapp .fab-tip{display:block!important;opacity:1!important;vis
 #lp-lic.on{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
 #lp-lic i{color:#8dc63f;margin-right:7px}
 @media(prefers-reduced-motion:reduce){html body .fab-whatsapp .fab-tip{animation:none;transform:translateY(-50%)}#lp-lic{transition:none}}
+html body .fab-whatsapp{animation:lp-pulse 1.6s ease-out infinite}
+@keyframes lp-pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.75)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){html body .fab-whatsapp{animation:none}}
 </style>
 <div id="lp-lic" role="status"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>PPB Licence No: <?php echo esc_html( $license ); ?></div>
 <script>
@@ -37,11 +40,11 @@ html body .fab-whatsapp .fab-tip{display:block!important;opacity:1!important;vis
     box.classList.add('on');
   }
   function hide(){ box.classList.remove('on'); }
-  /* twice per page view, 10 seconds each, 3 seconds apart */
+  /* 3 times per page view, 10 seconds each, 3 seconds apart */
   setTimeout(show, 500);
   setTimeout(hide, 10500);
   setTimeout(show, 13500);
-  setTimeout(hide, 23500);
+  setTimeout(hide, 23500); setTimeout(show, 26500); setTimeout(hide, 36500);
 })();
 </script>
     <?php
